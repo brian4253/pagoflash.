@@ -1,0 +1,9 @@
+{
+  "name": "PagoFlash",
+  "short_name": "PagoFlash",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#102d68",
+  "description": "Prototipo de pagos de servicios"
+}
